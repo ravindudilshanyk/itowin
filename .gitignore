@@ -1,0 +1,6 @@
+.venv/
+build/
+dist/
+dist-installer/
+__pycache__/
+*.pyc

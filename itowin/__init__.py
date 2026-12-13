@@ -1,0 +1,6 @@
+"""iToWin by Civora - get iPhone photos onto your PC. GPL-3.0-or-later."""
+APP_NAME = "iToWin"
+BRAND = "Civora"
+VERSION = "1.0.0"
+SLOGAN = "Built for Real Life."
+SOURCE_URL = "https://github.com/civora/itowin"
